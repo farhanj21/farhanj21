@@ -12,6 +12,8 @@
 
 A developer by profession but a gamer by heart. I have a passion for creating immersive experiences and innovative solutions. You can find me playing something cinema on my YouTube. Currently indulged in refining my skills and raging at FPS and soulslike games. You might find me having a heart attack watching my favourite football team (Barcelona) play or watching cars go around in circles (F1).
 
+Currently an AI Engineer at SaveLife.AI
+
 
 <h3><img src="./assets/projects.svg" width="100%" alt="Projects" /></h3>
 
